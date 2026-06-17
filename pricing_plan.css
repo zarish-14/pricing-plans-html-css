@@ -1,0 +1,52 @@
+header{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size:100px;
+    text-shadow: 2px 2px 10px yellowgreen;
+    text-decoration: underline overline yellowgreen;
+}
+body{
+    background-color:gray;
+}
+.one, .two , .three {
+    border:10px solid yellowgreen;
+    background-color: antiquewhite;
+    width: 300px;
+    height: 400px;
+    padding: 20px;
+    text-align: center;
+    font-style: italic;
+   
+
+}
+.one h2 , .two h2 , .three h2{
+    text-decoration-line: underline;
+    text-decoration-color: yellowgreen;
+    text-decoration-style: dotted;
+}
+.one:hover , .two:hover, .three:hover{
+          transform: scale(1.1);
+          transition-duration: 0.3s;
+          transition-property: transform;
+}
+.wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    margin-top: 200px;
+}
+ul{
+    padding: 50px;
+    font-size: 25px;
+   
+}
+.plan-button{
+    background-color: black;
+    color:aliceblue;
+    
+}
+.plan-button:hover{
+         background-color: gray;
+         
+}
